@@ -143,14 +143,4 @@ Password : password
 |---------|----------|
 | admin | adminpass |
 
----
 
-# 📜 License
-
-This project is **open-source** under the **MIT License**.
-
----
-
-<p align="center">
-<strong>Happy Coding ❤️</strong>
-</p>
