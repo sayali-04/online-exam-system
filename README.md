@@ -1,7 +1,5 @@
 # 🚀 Online Examination System – Java Spring Boot
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Java-17-blue?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/Java-17-blue?style=for-the-badge\&logo=java\&logoColor=white)" alt="Java 17">   \<img src="[https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge\&logo=springboot\&logoColor=white)" alt="Spring Boot">   \<img src="[https://img.shields.io/badge/Spring%20Security-6.x-green?style=for-the-badge&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring%20Security-6.x-green?style=for-the-badge\&logo=springsecurity\&logoColor=white)" alt="Spring Security">   \<img src="[https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL">   \<img src="[https://img.shields.io/badge/Maven-Build%20Tool-red?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-Build%20Tool-red?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven"> \</p>
-
 ## 📌 Project Overview
 
 The **Online Examination System** is a web-based application developed using **Java, Spring Boot, Spring Security, Thymeleaf, and MySQL**.
