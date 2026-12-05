@@ -51,24 +51,6 @@ The application follows a layered architecture to maintain separation of respons
 - **Repository Layer:** Handles database operations using Spring Data JPA.
 - **Database Layer:** Stores user, examination, question, and result information.
 
-## 📸 Screenshots
-
-### Admin Dashboard
-
-
-
-### Manage Examinations
-
-
-
-### Manage Questions
-
-
-
-### Student Examination Page
-
-
-
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
