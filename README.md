@@ -1,146 +1,173 @@
-# 🚀 Online Exam System – Java (Spring Boot)
+# 🚀 Online Examination System – Java Spring Boot
 
-<p align="center">
-<img src="https://img.shields.io/badge/Java-17-blue?style=for-the-badge&logo=java&logoColor=white" alt="Java 17">
-<img src="https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3.x">
-<img src="https://img.shields.io/badge/JPA%20%2F%20Hibernate-red?style=for-the-badge" alt="JPA / Hibernate">
-<img src="https://img.shields.io/badge/H2%20Database-lightgrey?style=for-the-badge" alt="H2 Database">
-</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/Java-17-blue?style=for-the-badge&logo=java&logoColor=white](https://img.shields.io/badge/Java-17-blue?style=for-the-badge\&logo=java\&logoColor=white)" alt="Java 17">   \<img src="[https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge\&logo=springboot\&logoColor=white)" alt="Spring Boot">   \<img src="[https://img.shields.io/badge/Spring%20Security-6.x-green?style=for-the-badge&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring%20Security-6.x-green?style=for-the-badge\&logo=springsecurity\&logoColor=white)" alt="Spring Security">   \<img src="[https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/MySQL-Database-blue?style=for-the-badge\&logo=mysql\&logoColor=white)" alt="MySQL">   \<img src="[https://img.shields.io/badge/Maven-Build%20Tool-red?style=for-the-badge&logo=apachemaven&logoColor=white](https://img.shields.io/badge/Maven-Build%20Tool-red?style=for-the-badge\&logo=apachemaven\&logoColor=white)" alt="Maven"> \</p>
 
-A comprehensive **Online Examination System** built using **Spring Boot, Spring Security, Thymeleaf, Bootstrap 5**, and **JPA/Hibernate**.  
-The platform provides a secure and user-friendly environment for **Admins** and **Students** to manage and take online tests effectively.
+## 📌 Project Overview
+
+The **Online Examination System** is a web-based application developed using **Java, Spring Boot, Spring Security, Thymeleaf, and MySQL**.
+
+It provides a platform for administrators to manage examinations and questions, while students can register, log in, and participate in timed multiple-choice examinations.
+
+The system automates exam evaluation, calculates student scores, and provides performance reports.
+
+## ✨ Key Features
+
+### 👨‍💻 Admin Features
+
+- Secure administrator login.
+- Admin dashboard.
+- Create, update, view, and delete examinations.
+- Manage MCQ questions.
+- Manage examination question banks.
+- View student examination submissions.
+
+### 🎓 Student Features
+
+- Student registration and login.
+- Student dashboard.
+- View available examinations.
+- Attend timed multiple-choice examinations.
+- Automatic submission when the examination timer expires.
+- Automatic answer evaluation and score calculation.
+- View examination results and performance reports.
+
+## 🛠️ Tech Stack
+
+| Category             | Technologies                    |
+| -------------------- | ------------------------------- |
+| Programming Language | Java 17                         |
+| Backend Framework    | Spring Boot 3                   |
+| Security             | Spring Security                 |
+| Frontend             | Thymeleaf, HTML, CSS, Bootstrap |
+| Database             | MySQL                           |
+| ORM                  | Spring Data JPA, Hibernate      |
+| Build Tool           | Maven                           |
+| IDE                  | IntelliJ IDEA                   |
+
+## 🏗️ Application Architecture
+
+The application follows a layered architecture to maintain separation of responsibilities.
+
+- **Controller Layer:** Handles incoming web requests and application navigation.
+- **Service Layer:** Contains business logic and examination-related operations.
+- **Repository Layer:** Handles database operations using Spring Data JPA.
+- **Database Layer:** Stores user, examination, question, and result information.
+
+## 📸 Screenshots
+
+### Admin Dashboard
 
 
 
-# 📸 Screenshots
+### Manage Examinations
 
 
-<table width="100%">
+
+### Manage Questions
 
 
-<tr>
-<td align="center"><b>Exam Page (with Pagination)</b></td>
-</tr>
-<tr>
-<td align="center"><img src="https://github.com/sumitkumar1503/online-exam-system/blob/master/screenshots/exampage.png" width="90%"></td>
-</tr>
 
-<tr>
-<td align="center"><b>Admin Dashboard</b></td>
-</tr>
-<tr>
-<td align="center"><img src="https://github.com/sumitkumar1503/online-exam-system/blob/master/screenshots/admindashboard.png?raw=true" width="90%"></td>
-</tr>
+### Student Examination Page
 
-<tr>
-<td align="center"><b>Manage Exam</b></td>
-</tr>
-<tr>
-<td align="center"><img src="https://github.com/sumitkumar1503/online-exam-system/blob/master/screenshots/adminmanageexam.png" width="90%"></td>
-</tr>
 
-<tr>
-<td align="center"><b>Manage Question</b></td>
-</tr>
-<tr>
-<td align="center"><img src="https://github.com/sumitkumar1503/online-exam-system/blob/master/screenshots/adminmanagequestion.png" width="90%"></td>
-</tr>
-</table>
 
----
+## ⚙️ Installation and Setup
 
-# ✨ Features
+### Prerequisites
 
-## 👨‍💻 Admin Features
-- Secure Admin Login
-- Stats Dashboard (Total Students, Exams, Questions, Submissions)
-- **Exam CRUD** (title, duration, description)
-- **Question CRUD** per exam
-- Cascade deletes for exams → questions → results
-- Protect answered questions from accidental delete
-- Manage Students
-- Reset Student Password
-- Delete Student Account (cascade all related data)
-- View all submissions for any exam
+Make sure you have installed:
 
----
-
-## 🧑‍🎓 Student Features
-- Student Registration (Full Name, Email, Mobile, Profile Picture)
-- Secure Login
-- Dashboard with KPIs + Performance Chart
-- Take Exam (paginated interface + question palette)
-- Live Timer (auto submit)
-- Instant Results (score, percentage, pass/fail)
-- Detailed Review Page (correct vs incorrect answers)
-- Profile Update
-- Upload New Profile Picture
-- Change Password
-- View All Previous Exam Results
-
----
-
-# 🛠️ Tech Stack
-
-| Layer | Technology                                 |
-|------|--------------------------------------------|
-| Backend | Spring Boot 3, Spring Security 6           |
-| Frontend | Thymeleaf, Html, Bootstrap 5, Chart.js     |
-| Database | H2 (file-based) (configurable to other DB) |
-| ORM | Hibernate / JPA                            |
-| Build | Maven                                      |
-| Storage | Local File System for images               |
-
----
-
-# 🚀 How to Run the Project
-
-### ✔️ Prerequisites
-- Java **17+**
+- Java 17 or later
+- MySQL Server
 - Maven
-- Any IDE (IntelliJ, VS Code, Eclipse)
+- IntelliJ IDEA, Eclipse, or another Java IDE
+- Git
 
----
-
-### ✔️ Clone the Repository
+### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/sumitkumar1503/online-exam-system.git
+git clone https://github.com/Sayali-04/online-exam-system.git
 cd online-exam-system
 ```
 
----
+### 2. Create the MySQL Database
 
-### ✔️ Start the Application
+Open MySQL Workbench or MySQL Command Line and execute:
 
-Open the project → Run:
-
-`OnlineExamApplication.java`
-
-Server will start at:
-
-👉 http://localhost:7890
-
----
-
-# 🗄️ Database (H2)
-
-Access H2 Console:
-
-👉 http://localhost:7890/h2-console
-
-```
-JDBC URL : jdbc:h2:file:./data/examdb  
-Username : sa  
-Password : password
+```sql
+CREATE DATABASE examdb;
 ```
 
+### 3. Configure Database Connection
+
+Open:
+
+`src/main/resources/application.properties`
+
+Configure your MySQL credentials:
+
+```properties
+spring.application.name=online-exam
+server.port=8080
+
+spring.datasource.url=jdbc:mysql://localhost:3306/examdb
+spring.datasource.username=root
+spring.datasource.password=YOUR_MYSQL_PASSWORD
+
+spring.jpa.database-platform=org.hibernate.dialect.MySQLDialect
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+
+file.upload-dir=./uploads/
+```
+
+Replace `YOUR_MYSQL_PASSWORD` with your local MySQL password.
+
+**Important:** Do not commit your actual database password to GitHub.
+
+### 4. Run the Application
+
+Using the Maven wrapper on Windows:
+
+```bash
+mvnw.cmd spring-boot:run
+```
+
+Alternatively, run `OnlineExamApplication.java` from your IDE.
+
+### 5. Access the Application
+
+Once the application starts, open:
+
+```text
+http://localhost:8080
+```
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- Developing web applications using Java and Spring Boot.
+- Implementing authentication and role-based access using Spring Security.
+- Integrating MySQL with Spring Data JPA and Hibernate.
+- Building web interfaces using Thymeleaf.
+- Implementing examination workflows and timer-based submission.
+- Applying layered architecture and backend development concepts.
+
+## 🔮 Future Improvements
+
+- Add email notifications for examination results.
+- Implement advanced examination analytics.
+- Add more question types.
+- Improve examination scheduling and management.
+
+## 👩‍💻 Author
+
+**Sayali Pawar**
+
+- GitHub: [Sayali-04](https://github.com/Sayali-04)
+- LinkedIn: [Sayali Pawar](https://www.linkedin.com/in/sayali-pawar-3015532b5/)
+
 ---
 
-# 🔐 Default Admin User
-
-| Username | Password |
-|---------|----------|
-| admin | adminpass |
-
-
+⭐ If you find this project useful, feel free to explore the repository!
